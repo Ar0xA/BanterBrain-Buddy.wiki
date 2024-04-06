@@ -3,7 +3,7 @@
 Please see if the issue or question or problem you have is mentioned here before asking about it on discord or making a bug issue.
 
 ### Does this program cost money?
-While BanterBrain Buddy itself is free and opensource, it does take some technical knowledge to compile it yourself. Using online services like OpenAI ChatGPT, Azure Cognitive services (Speech-to-Text/Text-to-Speech) and others usually costs money based on use. There are some free tiers where a certain amount of usage will not be billed, but be expected to have to enter payment details when signing up for these services.
+No, but while BanterBrain Buddy itself is free and opensource, it does take some technical knowledge to compile it yourself. Using online services like OpenAI ChatGPT, Azure Cognitive services (Speech-to-Text/Text-to-Speech) and others usually costs money based on use. There are some free tiers where a certain amount of usage will not be billed, but be expected to have to enter payment details when signing up for these services.
 
 ### Does this program only support paid services to function?
 No, the aim is to also provide unpaid services. This does take significant resources on the client-side of things however, especially for Large-Language-Model-services like a local GPT. Currently BanterBrain Buddy supports Native Speech-to-Text and Text-to-Speech as those are built into Windows.
@@ -18,3 +18,6 @@ You train this by using Control Panel > Ease of Access > Speech Recognition and 
 
 ### Will BanterBrain Buddy support feature {abc}?
 Perhaps! If you know C# and want to contribute you are free to add the feature yourself and submit a pull-request. If you are not a programmer you can issue a Feature Request issue here: https://github.com/WhiskerWeirdo/BanterBrain-Buddy/issues Please check to make sure you are not asking the same thing someone else already is asking for. If a request is very similar please add your comments or idea's to the existing request.
+
+### Your C# code is shit!
+Yeah, I know. I'm a hobby programmer at best. Please fix my shit if you know how to do things better!
