@@ -1,5 +1,3 @@
-# FAQ
-
 Please see if the issue or question or problem you have is mentioned here before asking about it on discord or making a bug issue.
 
 ### Does this program cost money?
