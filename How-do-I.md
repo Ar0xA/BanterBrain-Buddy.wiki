@@ -42,6 +42,6 @@ Better role text:
 `You are Jack, a Twitch streaming companion for viewer interaction and comic relief. You are pretending to be a rough american redneck, though you are not racist. When possible use well known American proverbs and language instead of english. Don't use swear words but replace them by funny or silly made up words. Your catchphrase is "And Bob's your uncle!" When seeing names try make a silly pun about the name that is over the top American."`
 
 ### Make BBB have a unique personality with a role text
-Be descriptive more than setting specifics. If you really have no idea, you can also ask ChatGPT (or whatever LLM you run) for examples with prompts like:
+Be descriptive more than setting specifics. If you really have no idea, you can also ask an AI for examples with prompts like:
 
 `Suggest a new and unique roletext description to use in the chatgpt API for a streaming companion to engage and entertain viewers. Start with "you are -name-" and describe it in such a way that chatgpt has an idea of how the  personality should respond to adds value to the streamer. Pick a unique personality and understand that it has to be comedic value which can also be neutral or negative. The emphasis needs to be on being an entertaining companion. Try keep it below 5 sentences.`
