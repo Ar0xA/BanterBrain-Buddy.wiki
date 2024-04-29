@@ -1,6 +1,6 @@
 # Welcome to the BanterBrain-Buddy wiki!
 
-This is very much a work in progress. If you have anything to contribute please let me know on discord!
+If you are missing any information please contact us on [Discord](https://discord.banterbrain.tv)
 
 [FAQ](https://github.com/WhiskerWeirdo/BanterBrain-Buddy/wiki/FAQ)
 
