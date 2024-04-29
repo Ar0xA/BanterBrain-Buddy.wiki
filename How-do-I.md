@@ -16,7 +16,7 @@ You do this using audio input that reacts to the voice. For this to work correct
 ## Live2D
 
 ### How do I make the bot model mouth move with just audio input?
-For this you need to already have installed VB-Cable xplained here [Seperate audio inputs for BBB](https://github.com/WhiskerWeirdo/BanterBrain-Buddy/wiki/How-do-I/_edit#how-do-i-make-seperate-audio-inputs-for-bbb-thats-seperate-from-obs)  to create a seperate audio source. For the audio output in BBB then select this VB-Cable output source. In Live2d then set the mouth movement to that audio source. This is explained here:
+For this you need to already have installed VB-Cable explained here [Seperate audio inputs for BBB](https://github.com/WhiskerWeirdo/BanterBrain-Buddy/wiki/How-do-I/_edit#how-do-i-make-seperate-audio-inputs-for-bbb-thats-seperate-from-obs)  to create a seperate audio source. For the audio output in BBB then select this VB-Cable output source. In Live2d then set the mouth movement to that audio source. This is explained here:
 
 [![Audio only mouth in live2d](https://img.youtube.com/vi/yvDuogklhAY/0.jpg)](https://www.youtube.com/watch?v=yvDuogklhAY)
 
