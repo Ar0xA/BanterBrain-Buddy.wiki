@@ -3,7 +3,7 @@ This page explains some basics of working with BBB and integrating it with other
 ## OBS
 
 ### How do I make the bot talk on a separate to control audio channel?
-The easiest way is to use the OBS audio Application Audio Capture feature and add BBB. For more details on how to do this, see this example: 
+You can do this in two ways. The most flexible way is by adding virtual audio devices in Windows using VB-Cable  explained here [Seperate audio inputs for BBB](https://github.com/WhiskerWeirdo/BanterBrain-Buddy/wiki/How-do-I/_edit#how-do-i-make-seperate-audio-inputs-for-bbb-thats-seperate-from-obs). The _easiest_ way is to use the OBS audio Application Audio Capture feature and add BBB. For more details on how to do this, see this example: 
 
 [![Application audio capture](https://img.youtube.com/vi/XUa7mrpIFoE/0.jpg)](https://www.youtube.com/watch?v=XUa7mrpIFoE)
 
