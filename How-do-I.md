@@ -28,7 +28,7 @@ For that you use [VB Audio](https://vb-audio.com/Cable/). This creates 1 for fre
 
 [![VB-Audio cable](https://img.youtube.com/vi/Z-GnOZhaXTk/0.jpg)](https://www.youtube.com/watch?v=Z-GnOZhaXTk)
 
-## LLM
+## LLM GPT
 
 ### Make the LLM give longer responses
 By increasing max-tokens in the settings you are increasing the _chance_ for longer responses. Do note that this is not a guarantee and the LLM will still respond to what it thinks is most natural. Understand that tokens roughly represent words and that increasing max-tokens does mean an increased price per call to the API if you are on a pay-as-you-go subscription. Each LLM also has a max length that you cannot pass.
