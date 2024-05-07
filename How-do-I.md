@@ -31,7 +31,7 @@ For that you use [VB Audio](https://vb-audio.com/Cable/). This creates 1 for fre
 ## LLM GPT
 
 ### Make the LLM give longer responses
-By increasing max-tokens in the settings you are increasing the _chance_ for longer responses. Do note that this is not a guarantee and the LLM will still respond to what it thinks is most natural. Understand that tokens roughly represent words and that increasing max-tokens does mean an increased price per call to the API if you are on a pay-as-you-go subscription. Each LLM also has a max length that you cannot pass.
+By increasing max-tokens in the OpenAI or "response length" in the Ollama settings you are increasing the _chance_ for longer responses. Do note that this is not a guarantee and the LLM will still respond to what it thinks is most natural. Understand that tokens roughly represent words and that increasing max-tokens does mean an increased price per call to the API if you are on a pay-as-you-go subscription. Each LLM also has a max length that you cannot pass.
 
 ### Make the LLM respond more natural
 A big part of making the LLM respond more natural or generate more diverse texts is being descriptive enough. Include words to use or not to use or known famous people to imitate. Try describe the personality you are looking for instead of stating it.
