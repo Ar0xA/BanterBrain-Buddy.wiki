@@ -14,6 +14,10 @@ While it's definitely not up to the same level as paid API-based services like G
 You train this by using Control Panel > Ease of Access > Speech Recognition and then pick "Train your computer to better understand you" 
 ![image](https://github.com/WhiskerWeirdo/BanterBrain-Buddy/assets/163717269/d0c1a80b-9648-4d11-8615-1d89c95b3847)
 
+Another good idea, if you are not a native speaker is to enable the setting for non-native accents:
+
+![image](https://github.com/WhiskerWeirdo/BanterBrain-Buddy/assets/163717269/b59969ed-431d-495a-999b-252e9dba846c)
+
 ### Will BanterBrain Buddy support feature {abc}?
 Perhaps! If you know C# and want to contribute you are free to add the feature yourself and submit a pull-request. If you are not a programmer you can issue a Feature Request issue here: https://github.com/WhiskerWeirdo/BanterBrain-Buddy/issues Please check to make sure you are not asking the same thing someone else already is asking for. If a request is very similar please add your comments or idea's to the existing request.
 
