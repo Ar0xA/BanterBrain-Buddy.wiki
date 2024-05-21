@@ -25,4 +25,4 @@ Perhaps! If you know C# and want to contribute you are free to add the feature y
 Yeah, I know. I'm a hobby programmer at best. Please fix my shit if you know how to do things better!
 
 ### Do you accept donations?
-Thank you, but no. The thought is much appreciated but donations are not needed or accepted. If you feel the need to express your gratitude for the effort put into BBB please consider donating to the Ironmouse Defense Force (https://primaryimmune.org/donate) or your local animal shelter.
+The thought is much appreciated but donations are not needed. If you feel the need to express your gratitude for the effort put into BBB please consider donating to the Ironmouse Defense Force (https://primaryimmune.org/donate) or your local animal shelter.
