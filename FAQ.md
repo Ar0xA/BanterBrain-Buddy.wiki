@@ -6,7 +6,7 @@ No, but while BanterBrain Buddy itself is free and opensource, it does take some
 ### Does this program only support paid services to function?
 No, the aim is to also provide unpaid services. This does take significant resources on the client-side of things however, especially for Large-Language-Model-services like a local GPT. Currently BanterBrain Buddy supports Native Speech-to-Text and Text-to-Speech as those are built into Windows.
 
-**Note**: The current version does not support a local LLM like GPT4ALL yet.
+**Note**: Using Windows Native voices and Ollama you can run everything for free, no extra costs!
 
 ### Native Speech-To-Text accuracy is horrible!
 While it's definitely not up to the same level as paid API-based services like Google or Azure the most important part to improve Native Text-to-Speech is the training of it. This does take some time (about 10 minutes per session) but significantly improves the correct translation, especially if you have a non-native speaking accent. Doing this multiple times does improve accuracy for BanterBrain Buddy, but still will not be on-par with paid services.
