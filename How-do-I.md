@@ -20,6 +20,17 @@ For this you need to already have installed VB-Cable explained here [Seperate au
 
 [![Audio only mouth in live2d](https://img.youtube.com/vi/yvDuogklhAY/0.jpg)](https://www.youtube.com/watch?v=yvDuogklhAY)
 
+## Windows Native Speech Recognition
+
+### Install Windows Native speech recognition
+Having a voice installed does not automatically install speech recognition in Windows. To install a Windows Native speech recognition voice you:
+1.	Open the Control Panel on your Windows computer.
+2.	Navigate to the "Ease of Access" or "Accessibility" section.
+3.	Look for the "Speech Recognition" or "Speech" option and click on it.
+4.	In the Speech Recognition settings, you should see an option to "Set up Speech Recognition" or "Start Speech Recognition".
+5.	Click on the setup option and follow the on-screen instructions to set up speech recognition on your computer.
+6.	During the setup process, Windows will guide you through training the speech recognition engine by reading a series of phrases.
+7.	Once the setup is complete, the speech recognition engine should be installed and read
 
 ## Controlable audio inputs
 
